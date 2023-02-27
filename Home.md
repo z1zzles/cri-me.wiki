@@ -1,4 +1,4 @@
-# CrimeWarn - App de Digitalização em Relação à Criminalidade
+# CRiME - App de Digitalização em Relação à Criminalidade
 
 ## 1- Problema ou oportunidade percebida:
 O problema percebido é a falta de atenção e recursos no meio digital para as questões relacionadas à Criminalidade. Assim, teríamos a oportunidade de digitalizar o acesso a esses problemas, fazendo com que se construa uma comunidade de apoio, e um melhor acesso aos recursos necessários para solucionar esses problemas, como denúncias e compartilhamento de informações importantes.
